@@ -1,0 +1,19 @@
+{
+  "category": "Languages",
+  "type": "Plugin",
+  "name": "Structured Text",
+  "id": "OneWare.StructuredText",
+  "description": "IEC 61131-3 Structured Text editor support using the native STruCpp language server.",
+  "license": "MIT",
+  "sourceUrl": "https://github.com/pcbpat/OneWare.StructuredText/releases/download",
+  "links": [{ "name": "GitHub", "url": "https://github.com/pcbpat/OneWare.StructuredText" }],
+  "tabs": [{ "title": "Readme", "contentUrl": "https://raw.githubusercontent.com/pcbpat/OneWare.StructuredText/main/README.md" }],
+  "versions": [{
+    "version": "0.1.0",
+    "dependencies": [
+      { "id": "NodeJS", "minVersion": "22.0.0" },
+      { "id": "STruCpp", "minVersion": "0.8.1.1" }
+    ],
+    "targets": [{ "target": "all" }]
+  }]
+}
